@@ -10,7 +10,7 @@ I build models for decisions I’ve had to make myself or help someone else make
 ## Finance
 
 - **Private Markets Fund Comparison.** I turned a repeated spreadsheet analysis into a tool the team could reuse. It compares cash flows and fee structures, then shows how sensitive the decision is to changes in assumptions. [Methods and presentation](docs/private-markets.md)
-- **Credit Fundamentals & Analytics.** I built a public-filings workflow that combines peer comparisons, a bankruptcy-risk screen, and cash-flow stress testing. [Live app](https://credit-fundamentals-analytics.onrender.com/) · [Methods and presentation](docs/credit-analytics.md)
+- **Credit Fundamentals & Analytics.** Heavy upfront spending and limited early revenue can make leverage hard to interpret for young tech companies. I built this to compare borrowers with peers, look for patterns linked to past bankruptcies, and test what happens to cash flow under stress. [Live app](https://credit-fundamentals-analytics.onrender.com/) · [Methods and presentation](docs/credit-analytics.md)
 - **Mutual Fund Ranking Pipeline.** The public Python version screens funds and ranks them within peer groups using return and Sharpe-ratio percentiles. [Code, synthetic data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
 
 ## Hamilton coursework
