@@ -1,67 +1,22 @@
-# Quant, Alternative Data, and Applied Statistics
+# Data Science Project Portfolio
 
-I am interested in problems where the answer is not sitting in one clean dataset. The projects here use financial cash flows, fund metrics, environmental sensors, weather records, and time series to build evidence from incomplete information.
+I build models for decisions I’ve had to make myself or help someone else make. Here are the apps, examples, and write-ups behind that work.
 
-There are three main threads.
+## Golf analytics
 
-## Finance and decision tools
+- **Home Course AI.** I built a map to help golfers see where the ground might play differently and a tee-shot simulator to decide where to aim. [Palmer Course demo](https://jaikritbhattacharya.github.io/homecourse-ai-palmer/?hole=3) · [Code and 18-hole yardage book](https://github.com/JaikritBhattacharya/homecourse-ai-palmer)
+- **Practice Center.** I built an iPhone app so players could log drills and coaches could look at which practice habits were associated with better play. [App Store](https://apps.apple.com/us/app/practice-center/id6808329318) · [Methods and presentation](docs/practice-center.md)
 
-### [Private Markets Fund Comparison](https://fundperformanceframework.streamlit.app/)
+## Finance
 
-I built this to compare funds when cash-flow timing, fees, strategy mix, and terminal value all differ. It calculates XIRR and investment multiples, runs deterministic and Monte Carlo scenarios, tests when the preferred fund changes, and exports an Excel audit.
+- **Private Markets Fund Comparison.** I turned a repeated spreadsheet analysis into a tool the team could reuse. It compares cash flows and fee structures, then shows how sensitive the decision is to changes in assumptions. [Methods and presentation](docs/private-markets.md)
+- **Credit Fundamentals & Analytics.** I built a public-filings workflow that combines peer comparisons, a bankruptcy-risk screen, and cash-flow stress testing. [Live app](https://credit-fundamentals-analytics.onrender.com/) · [Methods and presentation](docs/credit-analytics.md)
+- **Mutual Fund Ranking Pipeline.** The public Python version screens funds and ranks them within peer groups using return and Sharpe-ratio percentiles. [Code, synthetic data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
 
-The demo uses synthetic or anonymized inputs. It is a decision model, not a return forecast.
+## Hamilton coursework
 
-### [Credit Fundamentals & Analytics](https://credit-fundamentals-analytics.onrender.com/)
-
-A credit analysis framework that automatically gathers SEC financials, computes peer comparisons, and flags accounting warning signs informed by *The Credit Investor’s Handbook*. Gradient-boosted machine learning identifies bankruptcy-related financial patterns, Shapley analysis explains the drivers, and Monte Carlo simulations test cash flow across 5,000 scenarios per case. Proposed-loan analysis covers repayment, contractual returns, and recovery, with core financial calculations exported to a formula-linked Excel workbook.
-
-Public technology-company training data · Private-company financial uploads
-
-### [Mutual Fund Ranking Pipeline](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
-
-This is the publishable quantitative core of a larger fund-finder prototype. It applies eligibility rules first, then ranks funds against peers using rolling-return and Sharpe percentile scores. It also keeps a separate record of exclusions so the ranking is easier to inspect.
-
-The public repo uses synthetic fund observations and has automated tests for thresholds, ties, weighting, and peer-group logic.
-
-## Alternative data and environmental signals
-
-To me, alternative-data work means using several imperfect sources together and checking whether they support the same conclusion.
-
-### [Golf Courses, Climate, and Water-Use Signals](https://github.com/JaikritBhattacharya/golf-course-water-signals)
-
-I compared golf-course evapotranspiration with forest, urban, residential, and desert-adjacent sites, then joined the series to NOAA temperature and precipitation. The goal was to see whether ET could provide a useful water-demand signal across New York and Arizona.
-
-The important limit is that ET is not metered irrigation. The project is useful because it combines sources and comparison groups, not because one proxy answers the whole question.
-
-### [Environmental Sensor Quality Control](https://github.com/JaikritBhattacharya/environmental-sensor-quality-control)
-
-Raw station data can look precise while still being wrong. This R workflow checks physical bounds, sensor tilt, battery state, missingness, and sampling intervals before using the observations.
-
-### [Flood-Stage Monitoring](https://github.com/JaikritBhattacharya/flood-stage-monitoring)
-
-This project joins river-gauge readings to site-specific thresholds, finds the first action and flood-stage crossings, and measures major-stage exceedance.
-
-### [Climate, Emissions, and Space-Data Visualization](https://github.com/JaikritBhattacharya/climate-emissions-visualization)
-
-A visualization-focused R exercise using long-run emissions, temperature anomalies, and space-launch records. These are separate descriptive questions; I do not treat space activity as an explanation for climate trends.
-
-## Statistical foundations
-
-### [Regression and Time-Series Forecasting](https://github.com/JaikritBhattacharya/regression-time-series-forecasting)
-
-My strongest R coursework project. It covers transformations, multivariate regression, residual diagnostics, AIC-based selection, seasonal decomposition, autoregressive models, ARIMA forecasting, and prediction intervals.
-
-### [R Environmental Data Fundamentals](https://github.com/JaikritBhattacharya/r-environmental-data-fundamentals)
-
-An early R exercise in vectorized calculations, unit conversion, data frames, indexing, and subsetting.
-
-## Early Python work
-
-### [Introductory Python Projects](https://github.com/JaikritBhattacharya/intro-python-course-projects)
-
-A clearly labeled course archive covering audio processing, text analysis, CSV grids, image manipulation, and web scraping. I kept it separate because it shows where I started, not where my quantitative work is now.
-
-## What I am building toward
-
-The credit framework brings together automated financial analysis, explainable machine learning, and downside simulation. A further direction is to train and validate models with proprietary borrower histories and alternative data, testing whether collections, renewals, backlog, and funding behaviour reveal credit signals beyond traditional ratios.
+- [Golf Courses, Climate, and Water-Use Signals](https://github.com/JaikritBhattacharya/golf-course-water-signals) compares evapotranspiration and weather across New York and Arizona sites.
+- [Regression and Time-Series Forecasting](https://github.com/JaikritBhattacharya/regression-time-series-forecasting) covers reservoir greenhouse-gas models and crop evapotranspiration forecasts in R.
+- [Environmental Sensor Quality Control](https://github.com/JaikritBhattacharya/environmental-sensor-quality-control) documents checks for missing or questionable weather-station readings.
+- [Flood-Stage Monitoring](https://github.com/JaikritBhattacharya/flood-stage-monitoring) identifies threshold crossings in stream-gauge data.
+- [Climate, Emissions, and Space-Data Visualization](https://github.com/JaikritBhattacharya/climate-emissions-visualization), [R Environmental Data Fundamentals](https://github.com/JaikritBhattacharya/r-environmental-data-fundamentals), and [Introductory Python Projects](https://github.com/JaikritBhattacharya/intro-python-course-projects) are earlier coursework.
