@@ -18,7 +18,7 @@ I built a tool to compare two funds as cash flows, distribution timing, and fee 
 
 I built a repeatable screen for comparing funds within peer groups. The public Python version ranks funds using return and Sharpe-ratio percentiles, with synthetic data and tests that make the ranking logic easy to inspect.
 
-[Code, sample data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
+[Code, sample data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline) · [Fund-ranking methodology and paper pilot](fund-ranking-methodology.md)
 
 ## Alternative data and applied research
 
