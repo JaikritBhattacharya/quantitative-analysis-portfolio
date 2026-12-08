@@ -18,12 +18,18 @@ I built a tool to compare two funds as cash flows, distribution timing, and fee 
 
 I built a repeatable screen for comparing funds within peer groups. The public Python version ranks funds using return and Sharpe-ratio percentiles, with synthetic data and tests that make the ranking logic easy to inspect.
 
-[Code, sample data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline) · [Fund-ranking methodology and paper pilot](fund-ranking-methodology.md)
+[Code, sample data, and tests](https://github.com/JaikritBhattacharya/mutual-fund-ranking-pipeline)
 
 ## Alternative data and applied research
 
 - **Home Course AI.** I combined multispectral satellite imagery, terrain, and weather data to estimate local course conditions. A separate Monte Carlo model simulates 5,000 tee-shot scenarios using shot dispersion, estimated rollout, and mapped hazards to recommend a club and aim point. [Live demo](https://jaikritbhattacharya.github.io/homecourse-ai-palmer/?hole=3) · [Code and yardage book](https://github.com/JaikritBhattacharya/homecourse-ai-palmer)
 - **Practice Center.** I built an iOS analytics app for 32 golfers and used regression to examine which practice habits were associated with later tournament performance. [Methods and presentation](practice-center.md) · [App Store](https://apps.apple.com/us/app/practice-center/id6808329318)
 - **Environmental data science and forecasting.** My Hamilton projects include satellite-based water-use analysis, time-series forecasting, sensor quality control, and flood-stage monitoring. [Hamilton coursework](../README.md#hamilton-coursework)
+
+## Testing improvements to mutual fund rankings
+
+I built a forward paper pilot to test whether revised ranking rules improve fund selection. It compares frozen shortlists against broad and category-matched peers to see how much of any performance difference comes from fund selection or style exposure.
+
+[Fund-ranking methodology and paper pilot](fund-ranking-methodology.md)
 
 [Browse the full project portfolio](../README.md)
