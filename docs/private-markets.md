@@ -1,6 +1,6 @@
 # Private Markets Fund Comparison
 
-[Project presentation](private-markets-fund-comparison.pdf) · [Streamlit app (sign-in required)](https://fundperformanceframework.streamlit.app/)
+[Project presentation](private-markets-fund-comparison.pdf) · [Interactive app](https://fundperformanceframework.streamlit.app/)
 
 Each time the team had another pair of funds to compare, they had to rebuild much of the same Excel analysis. I built a tool that lets them enter new cash-flow, strategy, and fee assumptions and run the comparison again.
 
