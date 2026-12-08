@@ -1,18 +1,18 @@
-# Investment Research Portfolio
+# Quantitative Finance & Strategy
 
-I build tools for investment decisions where the answer depends on the data and the assumptions. My work covers private fund comparisons, credit risk, and fund screening. I’m interested in where machine learning and alternative data can add information beyond a financial-statement or returns-based baseline.
-
-## Compare private-market funds
-
-I built a tool to compare two funds as cash flows, distribution timing, and fee structures change. Paired Monte Carlo draws put both funds through the same scenarios, so an analyst can see when the comparison holds and which assumptions reverse it. A formula-linked Excel export lets the team trace the calculations before making a recommendation.
-
-[Methods and presentation](private-markets.md) · [Interactive app (sign-in required)](https://fundperformanceframework.streamlit.app/)
+Studying physics and statistics taught me to ask what a familiar measure might be missing. That’s what draws me to finance. A leverage ratio can tell one story about a company while the timing of its cash flows tells another. Two funds can look similar on paper until you put them through the same market scenarios. I like finding a different way to approach those questions, whether that means building a simulation, testing a machine learning model, or looking for signals in less obvious data. Then I build a tool that lets someone see what would change their decision.
 
 ## Assess credit risk in technology companies
 
 Heavy upfront investment can make leverage hard to interpret when revenue is still catching up. I built an app that pulls SEC filings, compares leverage and liquidity with peers, and uses a gradient-boosted model to flag patterns associated with historical bankruptcies. A separate Monte Carlo stress test shows how changes in sales, margins, or payment timing affect cash flow. I’d like to test whether signals such as customer renewals or changes in collection timing add information to that filings-based screen.
 
 [Live app](https://credit-fundamentals-analytics.onrender.com/) · [Methods and presentation](credit-analytics.md)
+
+## Compare private-market funds
+
+I built a tool to compare two funds as cash flows, distribution timing, and fee structures change. Paired Monte Carlo draws put both funds through the same scenarios, so an analyst can see when the comparison holds and which assumptions reverse it. A formula-linked Excel export lets the team trace the calculations before making a recommendation.
+
+[Methods and presentation](private-markets.md) · [Interactive app](https://fundperformanceframework.streamlit.app/)
 
 ## Screen and rank mutual funds
 
